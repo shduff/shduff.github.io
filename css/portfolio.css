@@ -1,0 +1,94 @@
+
+
+
+.imushrooms{background-image:url(/imgs/icons/icon-mushrooms.PNG)}.iasp{background-image:url(/imgs/icons/icon-asp.PNG)}.ighost-town{background-image:url(/imgs/icons/icon-ghost-town.PNG)}.iphs{background-image:url(/imgs/icons/icon-phs.PNG)}.isoh{background-image:url(/imgs/icons/icon-soh.PNG)}.isprout{background-image:url(/imgs/icons/icon-sprout.png)}.ilost-things{background-image:url(/imgs/icons/icon-lost-things.PNG)}.iboycott{background-image:url(/imgs/icons/icon-boycott.PNG)}.i4x2{background-image:url(/imgs/icons/icon-4x2.PNG)}.ipermanence{background-image:url(/imgs/icons/icon-permanence.PNG)}.ibabushkas{background-image:url(/imgs/icons/icon-babushkas.PNG)}.isecond-line{background-image:url(/imgs/icons/icon-second-line.PNG)}
+
+:root{--paper:#FFFEFC;--ink:#2C2C2C;--orange:#FE7452;--deep-orange:#DE4805;--yellow:#F5B323;--red:#EB0B3C;--purple:#624C94;--green:#5F743E;--name:"Rock Salt",cursive;--hand:"Mansalva",cursive;--prose:"Atkinson Hyperlegible",Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:18px/1.55 var(--prose)}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--deep-orange)}button:focus-visible,a:focus-visible{outline:3px solid var(--purple);outline-offset:5px}button:hover,a:hover{text-decoration:underline;text-underline-offset:5px}
+.wrap{max-width:1480px;margin:auto;padding:55px 5vw 100px;display:grid;grid-template-columns:26% minmax(0,1fr);gap:5%}.intro{align-self:start;position:sticky;top:48px}h1{font:400 clamp(30px,3.5vw,51px)/1.6 var(--name);letter-spacing:-.04em;margin:0 0 9px;overflow-wrap:normal}.stroke{display:block;width:74%;height:10px;background:var(--orange);border-radius:80% 15% 65% 20%;transform:rotate(-2deg);margin:10px 0 26px}.intro>p{font:22px/1.45 var(--hand);margin:0 0 25px;max-width:28ch}.intro>p a{text-decoration-thickness:2px}.site-links{display:flex;flex-direction:column;align-items:start;gap:10px;font:20px/1.4 var(--hand)}nav{display:flex;flex-wrap:wrap;gap:12px 20px;margin:0 0 35px;font:25px/1.45 var(--hand)}nav button{border:0;background:transparent;padding:1px 5px;border-bottom:3px solid transparent}nav button[aria-pressed=true]{background:var(--yellow);transform:rotate(-3deg);border-radius:13% 5% 14% 8%}nav button:not([aria-pressed=true]):hover{border-bottom-color:var(--orange);text-decoration:none}#grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 3vw;align-content:start}.item{display:flex;flex-direction:column;align-items:center;border:0;background:none;padding:0;font:26px/1.3 var(--hand);text-align:center}.art{display:block;width:100%;aspect-ratio:1;background-repeat:no-repeat;background-position:center;background-size:contain;margin-bottom:18px}.item>.art{transition:transform .15s}.item:hover>.art{transform:rotate(-4deg)}.item>span:last-child{text-decoration:underline;text-decoration-color:var(--accent);text-decoration-thickness:3px;text-underline-offset:6px}.item:hover{text-decoration:none}.item:hover>span:last-child{text-decoration-thickness:5px}dialog{width:min(780px,calc(100% - 32px));max-height:90dvh;overflow:auto;border:0;border-radius:3px;padding:28px 36px 40px;background:var(--paper);color:var(--ink)}dialog::backdrop{background:#211d2d88}.dialog-top{display:flex;justify-content:space-between;align-items:center}.close{border:0;background:none;padding:8px 0;font:22px var(--hand)}dialog .art{height:180px;aspect-ratio:auto;margin:20px auto}dialog h2{font:400 clamp(23px,4vw,33px)/1.7 var(--name);margin:16px 0 25px}dialog article{font:19px/1.65 var(--prose)}dialog article p{margin:0 0 1em}dialog article a{text-decoration-thickness:2px}[hidden]{display:none!important}@media(max-width:1000px){.wrap{grid-template-columns:29% 1fr;gap:5%}#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.wrap{display:block;padding:28px 6vw 60px}.intro{position:static;margin-bottom:38px}h1{font-size:36px;line-height:1.5}h1 br{display:none}h1 br::after{content:" "}.stroke{width:150px;margin:12px 0 22px}.intro>p{max-width:40ch;font-size:22px}.site-links{flex-direction:row;flex-wrap:wrap;gap:12px 20px}nav{font-size:23px;gap:9px 14px;margin-bottom:28px}#grid{gap:30px 24px}.item{font-size:23px}dialog{padding:20px 24px 28px}dialog article{font-size:18px}}@media(prefers-reduced-motion:reduce){.item>.art{transition:none}}
+
+/* Portfolio left; one introduction and filter block right. */
+.wrap{max-width:1500px;display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,320px);gap:clamp(44px,6vw,100px);padding:64px 5vw 100px;align-items:start}
+.project-area{min-width:0}#grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px}
+.intro{position:sticky;top:56px;text-align:left}
+h1{font-size:clamp(32px,3vw,43px);line-height:1.65;letter-spacing:-.055em}
+.intro>p{font:24px/1.5 var(--hand);max-width:28ch;margin-bottom:23px}
+.intro>nav{display:block;margin:0;font:25px/1.7 var(--hand);max-width:28ch}
+.intro>nav button{display:inline;vertical-align:baseline;padding:0 3px;border:0;border-radius:0;background:transparent;font:inherit;transform:none;white-space:nowrap}
+.intro>nav button[aria-pressed=true]{text-decoration:underline;text-decoration-color:var(--deep-orange);text-decoration-thickness:3px;text-underline-offset:5px}
+.intro>nav button:hover{border:0;text-decoration:underline;text-decoration-color:var(--deep-orange)}
+@media(max-width:1050px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}.wrap{gap:40px;grid-template-columns:minmax(0,1fr) 280px}}
+@media(max-width:740px){.wrap{display:flex;flex-direction:column;padding:28px 6vw 60px;gap:32px}.intro{position:static;order:-1;margin:0;max-width:100%}.intro>p{max-width:42ch;font-size:22px}.intro>nav{max-width:100%;font-size:23px}h1{font-size:34px;line-height:1.5}.project-area{width:100%}#grid{gap:30px 24px}}
+.intro>nav{display:flex;flex-wrap:wrap;gap:9px 12px;line-height:1.5}.intro>nav button{padding:0 7px 2px;background:linear-gradient(transparent 83%,#FE745255 83%);border-radius:8% 15% 6% 12%}.intro>nav button:nth-child(3n+2){background:linear-gradient(transparent 83%,#F5B32380 83%)}.intro>nav button:nth-child(3n){background:linear-gradient(transparent 83%,#624C9440 83%)}.intro>nav button[aria-pressed=true]{background:var(--yellow);text-decoration:none;transform:rotate(-3deg)}
+/* Use the original filter-label marker treatment throughout. */
+.item>span:last-child{display:inline;text-decoration:none!important;background:linear-gradient(transparent 83%,color-mix(in srgb,var(--accent) 35%,transparent) 83%);padding:0 3px 3px;border-radius:8% 15% 6% 12%;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+a{background:linear-gradient(transparent 83%,#FE745255 83%);text-decoration:none!important;padding:0 2px 2px;border-radius:8% 15% 6% 12%;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+.close{background:linear-gradient(transparent 83%,#F5B32380 83%);text-decoration:none!important;border-radius:8% 15% 6% 12%}
+
+/* Hover changes pigment only: never offset or repeat the underline. */
+.item>span:last-child{--marker-color:var(--accent);--marker-opacity:35%}
+a{--marker-color:var(--orange);--marker-opacity:33%}
+.close{--marker-color:var(--yellow);--marker-opacity:50%}
+.item>span:last-child,a,.close{background-image:linear-gradient(transparent 83%,color-mix(in srgb,var(--marker-color) var(--marker-opacity),transparent) 83%);background-repeat:no-repeat;background-position:0 0;background-size:100% 100%}
+.item:hover>span:last-child{--marker-opacity:50%;background-position:0 0}
+a:hover{--marker-opacity:48%;background-position:0 0}
+.close:hover{--marker-opacity:65%;text-decoration:none}
+.intro>nav button:hover{background-image:linear-gradient(transparent 83%,#FE745280 83%);text-decoration:none!important;border-bottom:0}
+.intro>nav button:nth-child(3n+2):hover{background-image:linear-gradient(transparent 83%,#F5B323a6 83%)}
+.intro>nav button:nth-child(3n):hover{background-image:linear-gradient(transparent 83%,#624C9466 83%)}
+.intro>nav button[aria-pressed=true]:hover{background:var(--yellow)}
+
+/* Each filter keeps one randomly assigned pigment for line and selection. */
+.intro>nav button,.intro>nav button:nth-child(3n+2),.intro>nav button:nth-child(3n){--filter-opacity:32%;background:linear-gradient(transparent 83%,color-mix(in srgb,var(--filter-color) var(--filter-opacity),transparent) 83%);background-repeat:no-repeat;background-position:0 0}
+.intro>nav button:hover,.intro>nav button:nth-child(3n+2):hover,.intro>nav button:nth-child(3n):hover{--filter-opacity:62%;background:linear-gradient(transparent 83%,color-mix(in srgb,var(--filter-color) var(--filter-opacity),transparent) 83%);background-repeat:no-repeat;background-position:0 0}
+.intro>nav button[aria-pressed=true],.intro>nav button[aria-pressed=true]:hover{background:color-mix(in srgb,var(--filter-color) 48%,var(--paper));color:var(--ink);text-decoration:none!important}
+.intro>nav button[aria-pressed=true]:hover{background:color-mix(in srgb,var(--filter-color) 65%,var(--paper))}
+
+/* Constant marker thickness, independent of title line count. */
+.item>span:last-child{display:block;position:relative;max-width:100%;background:none!important;padding:0 0 9px;box-decoration-break:slice;-webkit-box-decoration-break:slice}
+.item>span:last-child::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%) rotate(-1deg);width:calc(100% + 12px);height:6px;background:var(--accent);border-radius:35% 13% 40% 18%;pointer-events:none}
+.item:hover>span:last-child::after{background:color-mix(in srgb,var(--accent) 82%,#2C2C2C)}
+a,.close{background-image:linear-gradient(var(--orange),var(--orange))!important;background-size:calc(100% - 0px) 5px!important;background-position:center bottom!important;background-repeat:no-repeat!important;padding-bottom:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+a:hover,.close:hover{background-image:linear-gradient(var(--deep-orange),var(--deep-orange))!important}
+.intro>nav button,.intro>nav button:nth-child(3n+2),.intro>nav button:nth-child(3n),.intro>nav button:hover,.intro>nav button:nth-child(3n+2):hover,.intro>nav button:nth-child(3n):hover{position:relative;background:none!important;padding:0 5px 8px;isolation:isolate}
+.intro>nav button::after{content:"";position:absolute;left:50%;bottom:0;transform:translateX(-50%) rotate(-1deg);width:calc(100% + 4px);height:6px;background:var(--filter-color);border-radius:35% 13% 40% 18%;z-index:-1;pointer-events:none}
+.intro>nav button:hover::after{background:color-mix(in srgb,var(--filter-color) 82%,#2C2C2C)}
+.intro>nav button[aria-pressed=true],.intro>nav button[aria-pressed=true]:hover{background:var(--filter-color)!important;border-radius:8% 15% 6% 12%;color:var(--selected-ink,var(--ink));transform:rotate(-3deg)}
+.intro>nav button[aria-pressed=true]::after{display:none}
+ .intro>nav{font-family:var(--name);font-size:17px;line-height:2.1;gap:15px 17px}.intro>nav button{font-family:inherit;padding-inline:4px}@media(max-width:740px){.intro>nav{font-size:16px}}
+/* Traditional left sidebar and varied fixed-height pigment strokes. */
+.wrap{grid-template-columns:minmax(280px,320px) minmax(0,1fr)}
+.item>span:last-child::after{width:var(--line-width,100%);height:7px;border-radius:0;transform:translateX(-50%);mask-size:100% 100%;-webkit-mask-size:100% 100%}
+@media(max-width:1050px){.wrap{grid-template-columns:280px minmax(0,1fr)}}
+@media(max-width:740px){.wrap{display:flex}.intro{order:-1}}
+.item:nth-child(4n+1)>span:last-child::after{mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2010%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M1%204%20Q18%201%2041%203%20T83%202%20Q96%201%20119%203%20L118%207%20Q89%209%2062%207%20T2%208Z%22%2F%3E%3C%2Fsvg%3E");-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2010%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M1%204%20Q18%201%2041%203%20T83%202%20Q96%201%20119%203%20L118%207%20Q89%209%2062%207%20T2%208Z%22%2F%3E%3C%2Fsvg%3E");}
+.item:nth-child(4n+2)>span:last-child::after{mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2010%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M1%203%20Q30%205%2054%202%20T119%203%20L116%208%20Q87%206%2063%209%20T3%207Z%22%2F%3E%3C%2Fsvg%3E");-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2010%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M1%203%20Q30%205%2054%202%20T119%203%20L116%208%20Q87%206%2063%209%20T3%207Z%22%2F%3E%3C%2Fsvg%3E");}
+.item:nth-child(4n+3)>span:last-child::after{mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2010%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M2%202%20Q27%200%2053%203%20T118%202%20L119%206%20Q91%2010%2067%207%20T1%208Z%22%2F%3E%3C%2Fsvg%3E");-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2010%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M2%202%20Q27%200%2053%203%20T118%202%20L119%206%20Q91%2010%2067%207%20T1%208Z%22%2F%3E%3C%2Fsvg%3E");}
+.item:nth-child(4n+4)>span:last-child::after{mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2010%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M1%205%20Q25%200%2052%202%20T119%201%20L117%207%20Q88%206%2062%209%20T2%208Z%22%2F%3E%3C%2Fsvg%3E");-webkit-mask-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2010%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M1%205%20Q25%200%2052%202%20T119%201%20L117%207%20Q88%206%2062%209%20T2%208Z%22%2F%3E%3C%2Fsvg%3E");}
+
+/* One chunky marker system, with subtle variations in its edges. */
+:root{--marker-shape:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%2010%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20d%3D%22M1%202%20Q28%200%2058%201%20T119%202%20L118%209%20Q86%2010%2059%209%20T2%209Z%22%2F%3E%3C%2Fsvg%3E")}
+.item>span:last-child::after,.intro>nav button::after,a:not(.home-link)::after{height:8px;border-radius:0;mask-image:var(--marker-shape)!important;-webkit-mask-image:var(--marker-shape)!important;mask-size:100% 100%;-webkit-mask-size:100% 100%;transform:translateX(-50%)}
+a:not(.home-link){display:inline-block;position:relative;max-width:100%;background:none!important;padding:0 1px 8px;text-decoration:none!important}
+a:not(.home-link)::after{content:"";position:absolute;bottom:0;left:50%;width:100%;background:var(--orange);pointer-events:none}
+a:not(.home-link):hover::after{background:var(--deep-orange)}
+.intro>nav button::after{height:8px}
+.stroke{height:12px;border-radius:0;transform:none;background:var(--orange);mask-image:var(--marker-shape);-webkit-mask-image:var(--marker-shape);mask-size:100% 100%;-webkit-mask-size:100% 100%}
+a.home-link,a.home-link:hover{display:inline;background:none!important;padding:0;color:inherit;text-decoration:none!important}
+a.home-link::after{content:none}
+
+/* Restore the rounded full-color marker shape, with a quieter hover tilt. */
+.item:hover>.art{transform:rotate(-1.25deg)}
+.item>span:last-child::after,.intro>nav button::after,a:not(.home-link)::after{mask-image:none!important;-webkit-mask-image:none!important;border-radius:35% 13% 40% 18%;transform:translateX(-50%) rotate(-1deg);height:6px}
+.stroke{mask-image:none!important;-webkit-mask-image:none!important;border-radius:35% 13% 40% 18%;height:10px;transform:rotate(-1deg)}
+
+/* Filter hover is text-only; geometry and marker stay fixed. */
+.intro>nav button,.intro>nav button:hover{transform:none!important;padding:0 5px 8px!important;border:0!important;background:none!important;transition:none}
+.intro>nav button[aria-pressed=true],.intro>nav button[aria-pressed=true]:hover{background:var(--filter-color)!important;color:var(--selected-ink,var(--ink))!important}
+.intro>nav button::after,.intro>nav button:hover::after{background:var(--filter-color)!important;transform:translateX(-50%) rotate(-1deg)!important;height:6px!important}
+.intro>nav button:hover{text-shadow:.35px 0 currentColor,-.35px 0 currentColor}
+
+/* Quiet hover: heavier labels and darker pigment, with stationary artwork. */
+.item>.art,.item:hover>.art{transform:none!important;transition:none!important}
+.intro>nav button:hover::after{background:color-mix(in srgb,var(--filter-color) 78%,var(--ink))!important}

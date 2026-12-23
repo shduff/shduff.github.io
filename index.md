@@ -1,14 +1,4 @@
 ---
-layout: default
+layout: null
 ---
-
-{% assign sorted_projects = site.projects | sort: "order" %}
-<div class="portfolio-page">
-{% for project in sorted_projects %}
-	<a href="{{project.url}}">
-		<div style="background-image:url('{% for feature in project.feature %}{{site.baseurl}}imgs/icons/{{feature.icon}}{% endfor %}');" id="{{project.slug}}" class="project-blob {{project.category}}">
-			<div class="project-title">{{project.title}}</div>
-		</div>
-	</a>
-{% endfor %}
-</div>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shaunalynn Duffy · Soft marker underlines</title><link rel="stylesheet" href="/css/portfolio-fonts.css"><link rel="stylesheet" href="/css/portfolio.css"></head><body><main class="wrap" id="home"><header class="intro"><h1><a class="home-link" href="/" aria-label="Shaunalynn Duffy, home">Shaunalynn<br> Duffy</a></h1><i class="stroke" aria-hidden="true"></i><p>I build places to learn, play in brass bands, and make writing and art. I co-founded and run <a href="#phs" id="powderhouse-link">Powderhouse</a> in Somerville, Massachusetts.</p><nav aria-label="Filter projects"></nav></header><section class="project-area" aria-label="Projects"><div id="grid"></div></section></main><dialog aria-labelledby="project-title"><div class="dialog-top"><button class="close" type="button">← Back to projects</button></div><div id="project-art"></div><h2 id="project-title"></h2><article></article></dialog><script src="/js/portfolio.js" defer></script></body></html>
